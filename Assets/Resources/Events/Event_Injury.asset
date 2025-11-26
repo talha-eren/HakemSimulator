@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef64f5f1724408d4e8e99d4b87a1441a, type: 3}
+  m_Name: Event_Injury
+  EventID: injury_01
+  Title: "Oyuncu Sakatlandı"
+  Description: "Orta sahada oyuncu yerde acı içinde. Rakip takım hücuma devam ediyor."
+  Options:
+  - OptionText: "Düdük çal, oyunu durdur"
+    IsCorrectDecision: 1
+    Consequence:
+      PerformanceChange: 5
+      FanSatisfactionChange: 10
+      StressLevelChange: 0
+      GivesFoul: 0
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "İnsani yaklaşım! Oyuncu sağlığı öncelikli."
+  - OptionText: "Oyun devam etsin"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -10
+      FanSatisfactionChange: -15
+      StressLevelChange: 10
+      GivesFoul: 0
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Kötü karar! Oyuncu ciddi şekilde sakatlanmış olabilir."
+  CriticalityLevel: 3
+  MatchMinute: 29
+
+

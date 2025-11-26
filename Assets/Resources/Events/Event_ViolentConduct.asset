@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef64f5f1724408d4e8e99d4b87a1441a, type: 3}
+  m_Name: Event_ViolentConduct
+  EventID: violent_conduct_01
+  Title: "Şiddet İçeren Hareket"
+  Description: "Oyuncu topta yokken rakibine dirsek atıyor. Asistan hakem durumu gördü."
+  Options:
+  - OptionText: "Kırmızı kart göster"
+    IsCorrectDecision: 1
+    Consequence:
+      PerformanceChange: 15
+      FanSatisfactionChange: -10
+      StressLevelChange: 10
+      GivesFoul: 1
+      GivesYellowCard: 0
+      GivesRedCard: 1
+      FeedbackMessage: "Kesinlikle doğru! Şiddet içeren davranışa tolerans yok."
+  - OptionText: "Sarı kart yeterli"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -15
+      FanSatisfactionChange: 5
+      StressLevelChange: 15
+      GivesFoul: 1
+      GivesYellowCard: 1
+      GivesRedCard: 0
+      FeedbackMessage: "Çok hafif! Şiddet içeren davranış kırmızı kart gerektirir."
+  - OptionText: "Görmezden gel"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -25
+      FanSatisfactionChange: 0
+      StressLevelChange: 20
+      GivesFoul: 0
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Kabul edilemez! Maçın kontrolünü kaybettiniz."
+  CriticalityLevel: 5
+  MatchMinute: 63
+
+

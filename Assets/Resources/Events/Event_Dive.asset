@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef64f5f1724408d4e8e99d4b87a1441a, type: 3}
+  m_Name: Event_Dive
+  EventID: dive_01
+  Title: "Simülasyon İddiası"
+  Description: "Forvet oyuncusu ceza sahasında düştü. Hafif bir temas var gibi ama abartılı bir düşüş."
+  Options:
+  - OptionText: "Simülasyon, sarı kart ver"
+    IsCorrectDecision: 1
+    Consequence:
+      PerformanceChange: 10
+      FanSatisfactionChange: -5
+      StressLevelChange: 8
+      GivesFoul: 0
+      GivesYellowCard: 1
+      GivesRedCard: 0
+      FeedbackMessage: "Cesur ve doğru karar! Simülasyondu."
+  - OptionText: "Penaltı ver"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -20
+      FanSatisfactionChange: 15
+      StressLevelChange: 20
+      GivesFoul: 1
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Büyük hata! Oyuncu simülasyon yaptı."
+  - OptionText: "Devam ettir"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -5
+      FanSatisfactionChange: 0
+      StressLevelChange: 3
+      GivesFoul: 0
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Eksik müdahale! Sarı kart verilmeliydi."
+  CriticalityLevel: 5
+  MatchMinute: 56
+
+

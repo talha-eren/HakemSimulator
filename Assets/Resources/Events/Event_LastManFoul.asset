@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef64f5f1724408d4e8e99d4b87a1441a, type: 3}
+  m_Name: Event_LastManFoul
+  EventID: last_man_foul_01
+  Title: "Son Adam Faul"
+  Description: "Defans oyuncusu, kaleciyle yalnız kalan forvetle topa gitmek yerine oyuncuya faul yapıyor."
+  Options:
+  - OptionText: "Kırmızı kart ve faul"
+    IsCorrectDecision: 1
+    Consequence:
+      PerformanceChange: 10
+      FanSatisfactionChange: -12
+      StressLevelChange: 10
+      GivesFoul: 1
+      GivesYellowCard: 0
+      GivesRedCard: 1
+      FeedbackMessage: "Doğru karar! Net gol fırsatını engelledi."
+  - OptionText: "Sarı kart ve faul"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -8
+      FanSatisfactionChange: 0
+      StressLevelChange: 8
+      GivesFoul: 1
+      GivesYellowCard: 1
+      GivesRedCard: 0
+      FeedbackMessage: "Yetersiz! Son adam faulu kırmızı kart gerektirir."
+  - OptionText: "Sadece faul"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -12
+      FanSatisfactionChange: 5
+      StressLevelChange: 10
+      GivesFoul: 1
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Çok hafif kaldı! Kart verilmeliydi."
+  CriticalityLevel: 5
+  MatchMinute: 81
+
+

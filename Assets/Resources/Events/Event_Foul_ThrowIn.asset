@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef64f5f1724408d4e8e99d4b87a1441a, type: 3}
+  m_Name: Event_Foul_ThrowIn
+  EventID: foul_throwin_01
+  Title: "Hatalı Taç Atışı"
+  Description: "Oyuncu taç atarken ayağını çizgiden içeri alıyor ve tek ayak havada."
+  Options:
+  - OptionText: "İhlal var, karşı takıma ver"
+    IsCorrectDecision: 1
+    Consequence:
+      PerformanceChange: 5
+      FanSatisfactionChange: -5
+      StressLevelChange: 2
+      GivesFoul: 0
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Doğru! Kurallara dikkat etmek önemli."
+  - OptionText: "Kabul et, devam"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -3
+      FanSatisfactionChange: 5
+      StressLevelChange: 0
+      GivesFoul: 0
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Küçük bir ihlaldi ama kaçırdınız."
+  CriticalityLevel: 1
+  MatchMinute: 12
+
+

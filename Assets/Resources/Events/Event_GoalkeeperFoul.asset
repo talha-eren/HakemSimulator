@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef64f5f1724408d4e8e99d4b87a1441a, type: 3}
+  m_Name: Event_GoalkeeperFoul
+  EventID: goalkeeper_foul_01
+  Title: "Kaleci Çıkışı"
+  Description: "Kaleci ceza sahasında topa çıkıyor ama forvetle çarpışıyor. Top kalepere gidiyordu."
+  Options:
+  - OptionText: "Penaltı ve kırmızı kart"
+    IsCorrectDecision: 1
+    Consequence:
+      PerformanceChange: 10
+      FanSatisfactionChange: -15
+      StressLevelChange: 15
+      GivesFoul: 1
+      GivesYellowCard: 0
+      GivesRedCard: 1
+      FeedbackMessage: "Zor ama doğru karar! Net gol fırsatı engellendi."
+  - OptionText: "Penaltı ve sarı kart"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -5
+      FanSatisfactionChange: 0
+      StressLevelChange: 10
+      GivesFoul: 1
+      GivesYellowCard: 1
+      GivesRedCard: 0
+      FeedbackMessage: "Eksik karar! Net gol fırsatı için kırmızı kart gerekli."
+  - OptionText: "Sadece penaltı"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -10
+      FanSatisfactionChange: 5
+      StressLevelChange: 12
+      GivesFoul: 1
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Yetersiz! Net gol fırsatı engellendiğinde kart gerekir."
+  CriticalityLevel: 5
+  MatchMinute: 72
+
+

@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef64f5f1724408d4e8e99d4b87a1441a, type: 3}
+  m_Name: Event_Handball
+  EventID: handball_01
+  Title: "Elle Oynama Şüphesi"
+  Description: "Savunma oyuncusunun koluna top çarpıyor. Ancak kol vücuda yakın ve doğal pozisyonda."
+  Options:
+  - OptionText: "Penaltı ver"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -15
+      FanSatisfactionChange: 10
+      StressLevelChange: 15
+      GivesFoul: 1
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Çok ağır karar! Kol doğal pozisyondaydı."
+  - OptionText: "Devam ettir"
+    IsCorrectDecision: 1
+    Consequence:
+      PerformanceChange: 10
+      FanSatisfactionChange: -10
+      StressLevelChange: 5
+      GivesFoul: 0
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Mükemmel! Kol doğal pozisyondaydı."
+  - OptionText: "Ceza sahası dışında faul"
+    IsCorrectDecision: 0
+    Consequence:
+      PerformanceChange: -8
+      FanSatisfactionChange: 0
+      StressLevelChange: 8
+      GivesFoul: 1
+      GivesYellowCard: 0
+      GivesRedCard: 0
+      FeedbackMessage: "Faul yok! Top kasıtsız çarptı."
+  CriticalityLevel: 5
+  MatchMinute: 78
+
+
